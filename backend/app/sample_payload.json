@@ -1,0 +1,85 @@
+{
+  "profile": {
+    "name": "Asha",
+    "age": 32,
+    "city": "Bengaluru",
+    "dependents": 2,
+    "risk_profile": "moderate"
+  },
+  "cash_flow": {
+    "monthly_income": 150000,
+    "monthly_expense": 90000,
+    "household_members": 4
+  },
+  "emergency": {
+    "liquid_assets": 250000,
+    "sweep_fd": true
+  },
+  "insurance": [
+    {
+      "category": "term",
+      "sum_assured": 10000000,
+      "annual_premium": 12000,
+      "members_covered": 1,
+      "insurer_claim_ratio": 0.97
+    },
+    {
+      "category": "health",
+      "sum_assured": 1000000,
+      "annual_premium": 18000,
+      "members_covered": 4,
+      "insurer_claim_ratio": 0.93
+    }
+  ],
+  "investments": [
+    {
+      "asset_class": "equity",
+      "value": 1200000
+    },
+    {
+      "asset_class": "debt",
+      "value": 400000
+    },
+    {
+      "asset_class": "gold",
+      "value": 150000
+    },
+    {
+      "asset_class": "international",
+      "value": 200000
+    }
+  ],
+  "debts": [
+    {
+      "kind": "home",
+      "balance": 3500000,
+      "interest_rate": 0.085,
+      "monthly_emi": 28000,
+      "secured": true
+    },
+    {
+      "kind": "credit_card",
+      "balance": 50000,
+      "interest_rate": 0.36,
+      "monthly_emi": 5000,
+      "secured": false
+    }
+  ],
+  "tax": {
+    "prefers_old_regime": false,
+    "section_80c": 120000,
+    "section_80d": 18000,
+    "home_loan_interest": 180000,
+    "capital_gains": 0
+  },
+  "retirement": {
+    "current_corpus": 850000,
+    "monthly_contribution": 25000,
+    "current_age": 32,
+    "retirement_age": 60,
+    "post_retirement_monthly_expense": 70000,
+    "expected_return_pre_retirement": 0.1,
+    "expected_return_post_retirement": 0.04,
+    "inflation": 0.05
+  }
+}
